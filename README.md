@@ -24,6 +24,16 @@ Accomplished **Frontend Engineer** with over 6 years of experience in building s
 
 ## Professional Experience
 
+### Product Engineer | Allstate India
+**Pune, India | Sept 2026 – Present**  
+*Insurance*
+
+- Collaborating with cross-functional teams, including QA and backend engineers, to deliver scalable insurance technology solutions.
+- Building intuitive, data-driven interfaces that simplify property insurance processes, improve operational efficiency, and enhance business user experiences.
+- Contributing to digital transformation initiatives by modernizing application experiences, streamlining legacy workflows, and developing scalable frontend solutions using React.js and TypeScript.
+
+**Project:** Properties Insurance Application
+
 ### React Lead  
 **Synechron** — Pune, India  
 *Feb 2025 – Present
